@@ -2,13 +2,16 @@
 
 # `BERGANTY / SEC`
 
-**SECURITY ENGINEERING · DEFENSIVE RESEARCH · PRODUCT DEVELOPMENT**
+**BLUE TEAM · SOC · SECURITY ENGINEERING**
 
 `> learn. build. test. improve._`
 
+🟢 **Open to junior SOC / Blue Team roles** — Brazil
+
 [![GitHub](https://img.shields.io/badge/GitHub-Berganty--Sec-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Berganty-Sec)
 [![Berga CyberSec](https://img.shields.io/badge/Initiative-Berga_CyberSec-0b3d2e?style=flat-square&labelColor=111827&logoColor=white)](https://github.com/Berganty-Sec)
-[![Focus](https://img.shields.io/badge/Focus-Blue_Team-14532d?style=flat-square&labelColor=111827)](#focus--roadmap)
+[![Focus](https://img.shields.io/badge/Focus-Blue_Team-14532d?style=flat-square&labelColor=111827)](#focus--current-focus)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o_Pedro_Bergamim-111827?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-pedro-bergamim-adorno-5099423ab/)
 
 </div>
 
@@ -21,7 +24,8 @@ $ whoami
 joao-pedro
 
 $ cat profile.conf
-role        = cybersecurity student & security tool builder
+role        = cybersecurity student · aspiring SOC analyst
+goal        = first role in SOC / Blue Team
 initiative  = Berga CyberSec
 interests   = blue team, linux, networks, python, digital forensics
 principle   = evidence > assumptions
@@ -59,19 +63,21 @@ A work-in-progress tool for **asset inventory, security assessments, risk evalua
 
 **Current maturity:** some components are implemented and locally tested, but this **does not mean every feature is deployed, integrated, or commercially ready**. Check the repository for current scope and limitations.
 
-#### `02 / Berga Forensics` — conceito em planning
-
-![Status](https://img.shields.io/badge/Status-planning-6d28d9?style=flat-square)
-
-A **separate initiative from Sentinel** exploring future tools and workflows for **digital forensics**: evidence integrity, chain of custody, analysis, and technical documentation.
-
-*Concept stage — not presented as an implemented product.*
-
-#### `03 / SOC Windows Brute-Force Detection` — lab
+#### `02 / SOC Windows Brute-Force Detection` — detection lab
 
 [![Repository](https://img.shields.io/badge/↗_Repository-SOC_Lab-111827?style=flat-square)](https://github.com/Berganty-Sec/soc-windows-bruteforce-detection)
 
-A learning project focused on **Windows authentication events** and identifying potential brute-force attempts. A hands-on space to practice log analysis and detection logic.
+A Python tool that reads Windows authentication failures (**4625, 4771, 4776, 4777**) from the live Security log or EVTX/XML exports and flags **brute force** and **password spraying**.
+
+- Detection logic also published as **Sigma rules** (convertible to Splunk, Elastic, Sentinel).
+- Mapped to **MITRE ATT&CK T1110.001 / T1110.003**.
+- Unit tests in CI and a sample report generated from synthetic events.
+
+#### `03 / Wireshark Home Lab` — network analysis
+
+[![Repository](https://img.shields.io/badge/↗_Repository-Wireshark_Lab-111827?style=flat-square)](https://github.com/Berganty-Sec/wireshark-home-lab)
+
+DNS traffic investigation in Wireshark: domain-to-IP mapping, CNAMEs and CDNs, missing IPv6 records, resolver usage and protocol hierarchy, with takeaways for blue team monitoring.
 
 ---
 
@@ -103,7 +109,7 @@ A learning project focused on **Windows authentication events** and identifying 
 [02] Defensive security, log analysis, and SOC fundamentals
 [03] Python, Linux, networking, and secure communications
 [04] Automated testing, traceability, and documentation
-[05] Digital forensics fundamentals for Berga Forensics
+[05] Digital forensics fundamentals (future Berga Forensics initiative)
 ```
 
 ---
@@ -121,7 +127,7 @@ A learning project focused on **Windows authentication events** and identifying 
 
 ```bash
 [+] Berga Sentinel    | Security Automation
-[~] Berga Forensics   | Research & Planning
+[~] Berga Forensics   | Research & Planning (concept stage)
 [+] Security Labs     | Defensive Security
 ```
 
@@ -131,9 +137,8 @@ A learning project focused on **Windows authentication events** and identifying 
 ### `~/connect` — let’s connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-Berganty--Sec-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Berganty-Sec)
-[![Instagram](https://img.shields.io/badge/Instagram-berganty.cyber-111827?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/berganty.cyber/)
-
-**LinkedIn:** https://www.linkedin.com/in/jo%C3%A3o-pedro-bergamim-adorno-5099423ab/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o_Pedro_Bergamim-111827?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-pedro-bergamim-adorno-5099423ab/)
+[![Instagram](https://img.shields.io/badge/Instagram-berga.cybersec-111827?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/berga.cybersec/)
 
 Working on something similar? I’m always interested in discussing **Blue Team, security tooling, automation, Linux, and security engineering**.
 
